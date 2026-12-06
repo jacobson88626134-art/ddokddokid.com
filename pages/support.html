@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="ko-KR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>고객센터 · 1:1 텔레그램 빠른 상담 및 A/S 접수 | 똑똑한아이디</title>
+    <meta name="description" content="똑똑한아이디 공식 고객센터입니다. 네이버 실명·비실명·일회용 아이디 구매 1:1 텔레그램 상담(@gamza79), 실시간 주문 양식 자동 생성, 초기 불량 100% 교환 A/S 접수 및 운영 정책을 확인하세요.">
+    <meta name="keywords" content="똑똑한아이디 고객센터, 네이버 아이디 구매 상담, 네이버 계정 A/S, 텔레그램 상담, 네이버 아이디 교환, 똑똑한아이디 텔레그램">
+    <meta name="author" content="똑똑한아이디">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+
+    <link rel="canonical" href="https://ddokddokid.com/pages/support">
+    <link rel="icon" type="image/webp" href="/img/logo.webp" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:site_name" content="똑똑한아이디">
+    <meta property="og:title" content="고객센터 · 1:1 텔레그램 빠른 상담 및 A/S 접수 | 똑똑한아이디">
+    <meta property="og:description" content="평균 응답 5분 이내! 공식 텔레그램(@gamza79) 1:1 빠른 상담, 구매·A/S 양식 자동 생성 및 100% 교환 보증 안내.">
+    <meta property="og:url" content="https://ddokddokid.com/pages/support">
+    <meta property="og:image" content="https://ddokddokid.com/img/logo.webp">
+
+    <!-- Google Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Noto Sans KR', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#07111F',
+                            900: '#0B192C',
+                            800: '#132743',
+                        },
+                        tg: {
+                            50: '#F0F9FF',
+                            100: '#E0F2FE',
+                            500: '#0EA5E9',
+                            600: '#0284C7',
+                            700: '#0369A1',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #F8FAFC;
+            color: #0F172A;
+            scroll-behavior: smooth;
+        }
+        .desk-card {
+            background: #FFFFFF;
+            border: 1px solid #E2E8F0;
+            transition: all 0.25s ease;
+        }
+        .desk-card:hover {
+            border-color: #38BDF8;
+            box-shadow: 0 12px 30px -12px rgba(14, 165, 233, 0.18);
+        }
+        .tab-active {
+            background-color: #0B192C !important;
+            color: #FFFFFF !important;
+            border-color: #0B192C !important;
+        }
+        .faq-cat-active {
+            background-color: #0EA5E9 !important;
+            color: #FFFFFF !important;
+            border-color: #0EA5E9 !important;
+        }
+        #copy-toast {
+            transition: all 0.3s ease;
+            transform: translateY(20px);
+            opacity: 0;
+            pointer-events: none;
+        }
+        #copy-toast.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    </style>
+
+    <!-- Schema.org JSON-LD: ContactPage + Organization + BreadcrumbList + FAQPage -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ContactPage",
+          "@id": "https://ddokddokid.com/pages/support#contactpage",
+          "url": "https://ddokddokid.com/pages/support",
+          "name": "똑똑한아이디 공식 고객센터",
+          "description": "네이버 일회용·1년 이상 비실명·휴면 실명 계정 1:1 텔레그램 빠른 상담 및 초기 불량 100% 교환 A/S 접수 센터",
+          "inLanguage": "ko-KR",
+          "mainEntity": {
+            "@type": "Organization",
+            "name": "똑똑한아이디",
+            "url": "https://ddokddokid.com/",
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "customer support",
+              "url": "https://t.me/gamza79",
+              "availableLanguage": ["Korean"]
+            }
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://ddokddokid.com/" },
+            { "@type": "ListItem", "position": 2, "name": "고객센터", "item": "https://ddokddokid.com/pages/support" }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "똑똑한아이디 공식 상담 채널은 어디인가요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "똑똑한아이디의 유일한 공식 1:1 상담 채널은 텔레그램 @gamza79 (https://t.me/gamza79)입니다. 사칭 계정에 주의하시고 반드시 고객센터 페이지의 공식 버튼을 통해 연결해 주세요."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "결제 후 계정은 얼마나 빨리 받을 수 있나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "공식 텔레그램(@gamza79)으로 주문 확정 및 입금 확인이 완료되면 평균 5분 이내에 검수가 완료된 계정 정보를 즉시 발송해 드립니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "초기 불량 발생 시 A/S 교환 기준은 어떻게 되나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "수령 직후 정상적인 국내 통신사 IP 환경에서 초기 로그인 불가 또는 자체 결함이 확인될 경우, 고객센터 A/S 양식을 통해 접수해 주시면 확인 즉시 100% 무상 교환 처리해 드립니다."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "최소 구매 수량과 현재 기준 단가는 어떻게 되나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "일회용 계정은 개당 1,600원(20개부터, 서비스 3~5개 추가 증정), 1년 이상 비실명 계정은 개당 14,000원(5개부터), 휴면 실명 계정은 개당 18,000원(5개부터)입니다. 단, 가격은 실시간 상황에 따라 변동될 수 있습니다."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="bg-[#F8FAFC] text-slate-900 antialiased">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="/" class="flex items-center gap-3 group" title="똑똑한아이디 공식 홈">
+                    <span class="text-3xl transform group-hover:scale-110 transition-transform">💡</span>
+                    <span class="text-2xl font-black tracking-tight text-navy-900 group-hover:text-tg-600 transition-colors">똑똑한아이디</span>
+                    <span class="hidden sm:inline-block text-[11px] font-mono font-bold bg-tg-50 text-tg-700 px-2.5 py-1 rounded-full border border-tg-100">
+                        SUPPORT DESK
+                    </span>
+                </a>
+
+                <nav class="hidden md:flex items-center space-x-7 text-sm font-semibold text-slate-600">
+                    <a href="/" class="hover:text-tg-600 transition-colors">홈</a>
+                    <a href="/pages/blog" class="hover:text-tg-600 transition-colors">블로그</a>
+                    <a href="/pages/cafe" class="hover:text-tg-600 transition-colors">카페</a>
+                    <a href="/pages/kin" class="hover:text-tg-600 transition-colors">지식인</a>
+                    <a href="/pages/resources" class="hover:text-tg-600 transition-colors">마케팅 자료실</a>
+                    <a href="/pages/support" class="text-tg-600 font-extrabold">고객센터</a>
+                </nav>
+
+                <div class="flex items-center gap-3">
+                    <a href="https://t.me/gamza79" target="_blank" rel="noopener noreferrer" class="hidden md:flex bg-tg-500 hover:bg-tg-600 text-white font-bold px-5 py-2.5 rounded-xl shadow-sm transition-all text-sm items-center gap-2">
+                        <i class="fab fa-telegram-plane"></i>
+                        <span>텔레그램 연결</span>
+                    </a>
+                    <button onclick="toggleMobileMenu()" class="md:hidden p-2 text-slate-700 hover:text-navy-900" aria-label="메뉴 열기">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-3 pb-6 space-y-2">
+            <a href="/" class="block py-2 text-slate-700 font-bold border-b border-slate-100">홈</a>
+            <a href="/pages/blog" class="block py-2 text-slate-700 font-bold border-b border-slate-100">블로그 마케팅</a>
+            <a href="/pages/cafe" class="block py-2 text-slate-700 font-bold border-b border-slate-100">카페 마케팅</a>
+            <a href="/pages/kin" class="block py-2 text-slate-700 font-bold border-b border-slate-100">지식인 마케팅</a>
+            <a href="/pages/resources" class="block py-2 text-slate-700 font-bold border-b border-slate-100">마케팅 자료실</a>
+            <a href="/pages/support" class="block py-2 text-tg-600 font-extrabold border-b border-slate-100">고객센터</a>
+            <a href="https://t.me/gamza79" target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-tg-500 text-white font-bold py-3 rounded-xl mt-3">
+                <i class="fab fa-telegram-plane mr-1.5"></i> 공식 텔레그램 (@gamza79) 바로가기
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero: Midnight Navy Concierge & Official Telegram Card -->
+        <section class="bg-navy-900 text-white relative overflow-hidden border-b border-slate-800">
+            <div class="absolute inset-0 opacity-20 pointer-events-none" style="background-image: radial-gradient(#38BDF8 1px, transparent 1px); background-size: 28px 28px;"></div>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20 relative z-10">
+
+                <!-- Breadcrumb -->
+                <nav aria-label="Breadcrumb" class="text-xs text-slate-400 mb-6 flex items-center gap-2">
+                    <a href="/" class="hover:text-white transition">홈</a>
+                    <span>/</span>
+                    <span class="text-sky-300 font-bold">고객센터</span>
+                </nav>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                    <!-- Left Copy -->
+                    <div class="lg:col-span-7">
+                        <div class="inline-flex items-center gap-2 bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 px-3.5 py-1.5 rounded-full text-xs font-bold mb-5">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                            실시간 1:1 상담 운영 중 · 평균 응답 5분 이내
+                        </div>
+
+                        <h1 class="text-3xl sm:text-5xl font-black tracking-tight leading-tight mb-5">
+                            똑똑한아이디 <span class="text-sky-400">공식 고객센터</span>
+                        </h1>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mb-8">
+                            신규 계정 주문 상담부터 대량 제휴 견적, 초기 불량 100% 교환 A/S까지.<br class="hidden sm:inline">
+                            모든 문의는 보안이 유지되는 <strong>공식 텔레그램(@gamza79)</strong>을 통해 담당자가 직접 신속하게 응대합니다.
+                        </p>
+
+                        <!-- Quick Metrics -->
+                        <div class="grid grid-cols-3 gap-4 max-w-lg">
+                            <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
+                                <div class="text-xl sm:text-2xl font-black text-sky-400 font-mono">5분</div>
+                                <div class="text-[11px] sm:text-xs text-slate-400 font-semibold mt-1">평균 응답·발송</div>
+                            </div>
+                            <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
+                                <div class="text-xl sm:text-2xl font-black text-emerald-400 font-mono">100%</div>
+                                <div class="text-[11px] sm:text-xs text-slate-400 font-semibold mt-1">초기 불량 교환</div>
+                            </div>
+                            <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
+                                <div class="text-xl sm:text-2xl font-black text-white font-mono">365일</div>
+                                <div class="text-[11px] sm:text-xs text-slate-400 font-semibold mt-1">연중무휴 접수</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Official Telegram Hub Card -->
+                    <div id="telegram-desk" class="lg:col-span-5">
+                        <div class="bg-white text-slate-900 rounded-3xl p-6 sm:p-8 shadow-2xl border border-sky-200/40 relative">
+                            <div class="flex items-center justify-between mb-5">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-12 h-12 rounded-2xl bg-tg-500 text-white flex items-center justify-center text-2xl shadow-lg shadow-sky-500/30">
+                                        <i class="fab fa-telegram-plane"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-xs font-extrabold text-tg-600 uppercase tracking-wider">OFFICIAL TELEGRAM</div>
+                                        <div class="text-lg font-black text-navy-900">1:1 빠른 상담 채널</div>
+                                    </div>
+                                </div>
+                                <span class="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-extrabold">
+                                    ● ONLINE
+                                </span>
+                            </div>
+
+                            <!-- Copyable Official ID Box -->
+                            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex items-center justify-between mb-5">
+                                <div>
+                                    <div class="text-[11px] font-bold text-slate-400">공식 텔레그램 아이디</div>
+                                    <div class="text-xl font-black font-mono text-navy-900 tracking-tight">@gamza79</div>
+                                </div>
+                                <button type="button" onclick="copyText('@gamza79', '공식 텔레그램 아이디(@gamza79)가 복사되었습니다.')" class="px-3.5 py-2 rounded-xl bg-white hover:bg-slate-100 border border-slate-300 text-xs font-extrabold text-slate-700 transition flex items-center gap-1.5">
+                                    <i class="far fa-copy text-tg-600"></i>
+                                    <span>ID 복사</span>
+                                </button>
+                            </div>
+
+                            <a href="https://t.me/gamza79" target="_blank" rel="noopener noreferrer" class="w-full bg-tg-500 hover:bg-tg-600 text-white font-extrabold py-4 px-6 rounded-2xl shadow-lg shadow-sky-500/25 transition-all flex items-center justify-center gap-2.5 text-base mb-3 active:scale-[0.99]">
+                                <i class="fab fa-telegram-plane text-xl"></i>
+                                <span>텔레그램 1:1 상담 바로 시작</span>
+                            </a>
+
+                            <a href="#inquiry-builder" class="w-full bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold py-3 px-4 rounded-xl transition flex items-center justify-center gap-2 text-xs">
+                                <i class="fas fa-magic text-tg-600"></i>
+                                <span>상담 전에 주문·A/S 양식 자동 작성하기 ↓</span>
+                            </a>
+
+                            <!-- Anti-Scam Notice -->
+                            <div class="mt-5 p-3.5 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900 leading-relaxed flex items-start gap-2.5">
+                                <i class="fas fa-shield-alt text-amber-600 mt-0.5 flex-shrink-0"></i>
+                                <span><strong>사칭 주의:</strong> 똑똑한아이디는 오직 <code>@gamza79</code> 단일 계정만 운영합니다. 유사 아이디 및 선연락 DM에 주의하세요.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 1: Interactive Inquiry & A/S Ticket Builder -->
+        <section id="inquiry-builder" class="py-16 md:py-20 scroll-mt-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+                    <div>
+                        <span class="text-xs font-mono font-bold text-tg-600 uppercase tracking-wider">SMART TICKET BUILDER</span>
+                        <h2 class="text-2xl sm:text-3xl font-black text-navy-900 mt-1">1분 완성 · 상담 및 A/S 접수 양식 생성기</h2>
+                        <p class="text-sm text-slate-600 mt-2">원하는 유형을 선택하면 텔레그램으로 바로 보낼 수 있는 깔끔한 상담 메시지가 자동으로 완성됩니다.</p>
+                    </div>
+                    <div class="inline-flex items-center gap-2 bg-amber-50 border border-amber-200 text-amber-800 px-3.5 py-2 rounded-xl text-xs font-bold self-start">
+                        <i class="fas fa-bullhorn text-amber-600"></i>
+                        <span>공지알림: 가격은 실시간 상황에 따라 변동이 있음</span>
+                    </div>
+                </div>
+
+                <!-- Mode Tabs -->
+                <div class="grid grid-cols-3 gap-2.5 sm:gap-4 mb-8 max-w-2xl">
+                    <button type="button" id="tab-order" onclick="switchBuilderTab('order')" class="tab-active py-3.5 px-3 sm:px-5 rounded-2xl border border-slate-200 bg-white font-extrabold text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span>신규 구매 상담</span>
+                    </button>
+                    <button type="button" id="tab-as" onclick="switchBuilderTab('as')" class="py-3.5 px-3 sm:px-5 rounded-2xl border border-slate-200 bg-white text-slate-600 hover:border-navy-900 font-extrabold text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                        <i class="fas fa-sync-alt"></i>
+                        <span>초기 불량 A/S</span>
+                    </button>
+                    <button type="button" id="tab-b2b" onclick="switchBuilderTab('b2b')" class="py-3.5 px-3 sm:px-5 rounded-2xl border border-slate-200 bg-white text-slate-600 hover:border-navy-900 font-extrabold text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                        <i class="fas fa-handshake"></i>
+                        <span>대량·정기 제휴</span>
+                    </button>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                    <!-- Left Form Panel -->
+                    <div class="lg:col-span-7 bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+
+                        <!-- PANEL 1: ORDER -->
+                        <div id="panel-order" class="space-y-6">
+                            <div>
+                                <div class="text-sm font-extrabold text-navy-900 mb-3">1. 구매 희망 계정 유형 및 수량 선택</div>
+                                <div class="space-y-3">
+                                    <!-- Tier 1: Disposable -->
+                                    <div class="p-4 rounded-2xl border border-slate-200 bg-slate-50/70 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                                        <div>
+                                            <div class="flex items-center gap-2">
+                                                <span class="font-extrabold text-slate-900 text-sm">일회용 계정</span>
+                                                <span class="text-[11px] font-bold bg-tg-100 text-tg-700 px-2 py-0.5 rounded-md">서비스 3~5개 증정</span>
+                                            </div>
+                                            <div class="text-xs text-slate-500 mt-0.5">₩1,600 / 개 · 최소 20개부터 ~</div>
+                                        </div>
+                                        <div class="flex items-center gap-2">
+                                            <button type="button" onclick="adjustOrder('disposable', -10)" class="w-8 h-8 rounded-lg bg-white border border-slate-300 font-black text-slate-700 hover:bg-slate-100">-</button>
+                                            <input type="number" id="qty-disposable" value="20" min="0" step="5" onchange="updateTicket()" class="w-16 text-center py-1.5 rounded-lg bg-white border border-slate-300 font-mono font-bold text-sm">
+                                            <button type="button" onclick="adjustOrder('disposable', 10)" class="w-8 h-8 rounded-lg bg-white border border-slate-300 font-black text-slate-700 hover:bg-slate-100">+</button>
+                                            <span class="text-xs font-bold text-slate-500">개</span>
+                                        </div>
+                                    </div>
+
+                                    <!-- Tier 2: Non-real 1yr+ -->
+                                    <div class="p-4 rounded-2xl border border-slate-200 bg-slate-50/70 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                                        <div>
+                                            <div class="flex items-center gap-2">
+                                                <span class="font-extrabold text-slate-900 text-sm">비실명 (1년 이상)</span>
+                                                <span class="text-[11px] font-bold bg-indigo-50 text-indigo-700 px-2 py-0.5 rounded-md">장기 숙성</span>
+                                            </div>
+                                            <div class="text-xs text-slate-500 mt-0.5">₩14,000 / 개 · 최소 5개부터 ~</div>
+                                        </div>
+                                        <div class="flex items-center gap-2">
+                                            <button type="button" onclick="adjustOrder('nonreal', -5)" class="w-8 h-8 rounded-lg bg-white border border-slate-300 font-black text-slate-700 hover:bg-slate-100">-</button>
+                                            <input type="number" id="qty-nonreal" value="0" min="0" step="5" onchange="updateTicket()" class="w-16 text-center py-1.5 rounded-lg bg-white border border-slate-300 font-mono font-bold text-sm">
+                                            <button type="button" onclick="adjustOrder('nonreal', 5)" class="w-8 h-8 rounded-lg bg-white border border-slate-300 font-black text-slate-700 hover:bg-slate-100">+</button>
+                                            <span class="text-xs font-bold text-slate-500">개</span>
+                                        </div>
+                                    </div>
+
+                                    <!-- Tier 3: Dormant Real-name -->
+                                    <div class="p-4 rounded-2xl border border-sky-200 bg-sky-50/40 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                                        <div>
+                                            <div class="flex items-center gap-2">
+                                                <span class="font-extrabold text-navy-900 text-sm">휴면 (실명) 계정</span>
+                                                <span class="text-[11px] font-bold bg-emerald-100 text-emerald-700 px-2 py-0.5 rounded-md">100% 국내 실명</span>
+                                            </div>
+                                            <div class="text-xs text-slate-500 mt-0.5">₩18,000 / 개 · 최소 5개부터 ~</div>
+                                        </div>
+                                        <div class="flex items-center gap-2">
+                                            <button type="button" onclick="adjustOrder('dormant', -5)" class="w-8 h-8 rounded-lg bg-white border border-slate-300 font-black text-slate-700 hover:bg-slate-100">-</button>
+                                            <input type="number" id="qty-dormant" value="5" min="0" step="5" onchange="updateTicket()" class="w-16 text-center py-1.5 rounded-lg bg-white border border-slate-300 font-mono font-bold text-sm">
+                                            <button type="button" onclick="adjustOrder('dormant', 5)" class="w-8 h-8 rounded-lg bg-white border border-slate-300 font-black text-slate-700 hover:bg-slate-100">+</button>
+                                            <span class="text-xs font-bold text-slate-500">개</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="order-channel" class="block text-xs font-extrabold text-slate-700 mb-2">2. 주력 사용 채널</label>
+                                    <select id="order-channel" onchange="updateTicket()" class="w-full p-3 rounded-xl bg-slate-50 border border-slate-300 text-sm font-bold text-slate-900 outline-none focus:border-tg-500">
+                                        <option value="블로그 상위노출 / 육성">블로그 상위노출 / 육성</option>
+                                        <option value="카페 침투 / 활성화">카페 침투 / 활성화</option>
+                                        <option value="지식인 Q&A / 채택">지식인 Q&A / 채택</option>
+                                        <option value="전 채널 복합 마케팅">전 채널 복합 마케팅</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="order-memo" class="block text-xs font-extrabold text-slate-700 mb-2">3. 추가 요청사항 (선택)</label>
+                                    <input type="text" id="order-memo" oninput="updateTicket()" placeholder="예: 즉시 발송 가능 여부 확인" class="w-full p-3 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 outline-none focus:border-tg-500">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- PANEL 2: A/S EXCHANGE -->
+                        <div id="panel-as" class="hidden space-y-5">
+                            <div class="p-4 rounded-2xl bg-sky-50 border border-sky-200 text-xs text-sky-900 leading-relaxed">
+                                <strong>빠른 교환 팁:</strong> 수령 직후 정상 국내 IP에서 발생한 초기 로그인 오류나 결함 아이디 목록을 함께 보내주시면 확인 후 즉시 100% 무상 교환해 드립니다.
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="as-type" class="block text-xs font-extrabold text-slate-700 mb-2">구매 계정 유형</label>
+                                    <select id="as-type" onchange="updateTicket()" class="w-full p-3 rounded-xl bg-slate-50 border border-slate-300 text-sm font-bold text-slate-900 outline-none focus:border-tg-500">
+                                        <option value="일회용 계정">일회용 계정</option>
+                                        <option value="비실명 (1년 이상)">비실명 (1년 이상)</option>
+                                        <option value="휴면 (실명) 계정">휴면 (실명) 계정</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="as-count" class="block text-xs font-extrabold text-slate-700 mb-2">교환 요청 수량</label>
+                                    <input type="number" id="as-count" value="1" min="1" oninput="updateTicket()" class="w-full p-3 rounded-xl bg-slate-50 border border-slate-300 text-sm font-mono font-bold text-slate-900 outline-none focus:border-tg-500">
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="as-reason" class="block text-xs font-extrabold text-slate-700 mb-2">발생 증상</label>
+                                    <select id="as-reason" onchange="updateTicket()" class="w-full p-3 rounded-xl bg-slate-50 border border-slate-300 text-sm font-bold text-slate-900 outline-none focus:border-tg-500">
+                                        <option value="최초 로그인 불가 / 비밀번호 불일치">최초 로그인 불가 / 비밀번호 불일치</option>
+                                        <option value="최초 접속 시 이미 보호조치 상태">최초 접속 시 이미 보호조치 상태</option>
+                                        <option value="활동 정지·자체 결함 확인">활동 정지·자체 결함 확인</option>
+                                        <option value="기타 오류">기타 오류</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="as-ip" class="block text-xs font-extrabold text-slate-700 mb-2">접속 환경</label>
+                                    <select id="as-ip" onchange="updateTicket()" class="w-full p-3 rounded-xl bg-slate-50 border border-slate-300 text-sm font-bold text-slate-900 outline-none focus:border-tg-500">
+                                        <option value="국내 LTE/5G 테더링 + 분리 브라우저">국내 LTE/5G 테더링 + 분리 브라우저</option>
+                                        <option value="국내 전용 고정 IP">국내 전용 고정 IP</option>
+                                        <option value="일반 PC / 와이파이">일반 PC / 와이파이</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div>
+                                <label for="as-detail" class="block text-xs font-extrabold text-slate-700 mb-2">구매 일자 및 문제 아이디 (선택)</label>
+                                <input type="text" id="as-detail" oninput="updateTicket()" placeholder="예: 오늘 14시 구매 / 문제 아이디 1건 (텔레그램에 스크린샷 첨부 예정)" class="w-full p-3 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 outline-none focus:border-tg-500">
+                            </div>
+                        </div>
+
+                        <!-- PANEL 3: B2B / BULK -->
+                        <div id="panel-b2b" class="hidden space-y-5">
+                            <div class="p-4 rounded-2xl bg-indigo-50 border border-indigo-200 text-xs text-indigo-900 leading-relaxed">
+                                <strong>대행사 · 실행사 전용 안내:</strong> 주간/월간 정기 공급 및 대량 발주 파트너사에는 별도 단가 협의와 우선 재고 배정 혜택을 지원합니다.
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="b2b-volume" class="block text-xs font-extrabold text-slate-700 mb-2">예상 월간 소요량</label>
+                                    <select id="b2b-volume" onchange="updateTicket()" class="w-full p-3 rounded-xl bg-slate-50 border border-slate-300 text-sm font-bold text-slate-900 outline-none focus:border-tg-500">
+                                        <option value="월 100 ~ 300개">월 100 ~ 300개</option>
+                                        <option value="월 300 ~ 1,000개">월 300 ~ 1,000개</option>
+                                        <option value="월 1,000개 이상 (대형 실행사)">월 1,000개 이상 (대형 실행사)</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="b2b-main" class="block text-xs font-extrabold text-slate-700 mb-2">주력 필요 라인업</label>
+                                    <select id="b2b-main" onchange="updateTicket()" class="w-full p-3 rounded-xl bg-slate-50 border border-slate-300 text-sm font-bold text-slate-900 outline-none focus:border-tg-500">
+                                        <option value="휴면(실명) + 일회용 혼합">휴면(실명) + 일회용 혼합</option>
+                                        <option value="일회용 대량 공급 중심">일회용 대량 공급 중심</option>
+                                        <option value="휴면(실명) 장기 육성 중심">휴면(실명) 장기 육성 중심</option>
+                                        <option value="1년 이상 비실명 + 실명 혼합">1년 이상 비실명 + 실명 혼합</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div>
+                                <label for="b2b-memo" class="block text-xs font-extrabold text-slate-700 mb-2">문의 내용</label>
+                                <input type="text" id="b2b-memo" oninput="updateTicket()" placeholder="예: 매주 월요일 정기 발주 단가 및 세팅 상담 요청" class="w-full p-3 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 outline-none focus:border-tg-500">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Live Generated Ticket Preview -->
+                    <div class="lg:col-span-5 bg-navy-900 text-white rounded-3xl p-6 sm:p-8 shadow-xl flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-5">
+                                <span class="text-xs font-mono font-bold text-sky-400">GENERATED MESSAGE</span>
+                                <span id="ticket-badge" class="text-[11px] font-bold bg-sky-500/20 text-sky-300 px-2.5 py-1 rounded-md">신규 구매 상담</span>
+                            </div>
+
+                            <pre id="ticket-preview" class="whitespace-pre-wrap font-sans text-xs sm:text-sm leading-relaxed text-slate-200 bg-navy-950/80 border border-white/10 rounded-2xl p-5 mb-5 min-h-[210px]"></pre>
+                        </div>
+
+                        <div class="space-y-2.5">
+                            <button type="button" onclick="copyTicketOnly()" class="w-full bg-white hover:bg-slate-100 text-navy-900 font-extrabold py-3.5 px-5 rounded-xl transition text-sm flex items-center justify-center gap-2">
+                                <i class="far fa-copy text-tg-600"></i>
+                                <span>작성된 양식 복사하기</span>
+                            </button>
+                            <button type="button" onclick="copyAndOpenTelegram()" class="w-full bg-tg-500 hover:bg-tg-600 text-white font-extrabold py-4 px-5 rounded-xl shadow-lg shadow-sky-500/25 transition text-sm flex items-center justify-center gap-2">
+                                <i class="fab fa-telegram-plane text-lg"></i>
+                                <span>양식 복사 후 텔레그램 (@gamza79) 열기</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Process & 100% A/S Guarantee Policy -->
+        <section class="py-16 bg-white border-y border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <!-- 4-Step Process -->
+                <div class="text-center mb-12">
+                    <span class="text-xs font-mono font-bold text-tg-600 uppercase tracking-wider">SUPPORT WORKFLOW</span>
+                    <h2 class="text-2xl sm:text-3xl font-black text-navy-900 mt-1">상담부터 수령·A/S까지 4단계 투명 절차</h2>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-16">
+                    <div class="desk-card rounded-2xl p-6">
+                        <div class="text-xs font-mono font-bold text-tg-600 mb-2">STEP 01</div>
+                        <h3 class="font-extrabold text-navy-900 mb-2">양식 작성 · 텔레그램 연결</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">위 생성기에서 원하는 유형과 수량을 고른 뒤 공식 텔레그램 <code>@gamza79</code>로 전송합니다.</p>
+                    </div>
+                    <div class="desk-card rounded-2xl p-6">
+                        <div class="text-xs font-mono font-bold text-tg-600 mb-2">STEP 02</div>
+                        <h3 class="font-extrabold text-navy-900 mb-2">실시간 재고 · 단가 확정</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">담당자가 실시간 재고와 당일 기준 단가, 서비스 증정 수량(일회용 3~5개)을 안내합니다.</p>
+                    </div>
+                    <div class="desk-card rounded-2xl p-6">
+                        <div class="text-xs font-mono font-bold text-tg-600 mb-2">STEP 03</div>
+                        <h3 class="font-extrabold text-navy-900 mb-2">결제 확인 · 5분 내 발송</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">1차 정상 검수를 마친 계정 목록을 결제 확인 직후 평균 5분 이내 신속하게 전달합니다.</p>
+                    </div>
+                    <div class="desk-card rounded-2xl p-6">
+                        <div class="text-xs font-mono font-bold text-tg-600 mb-2">STEP 04</div>
+                        <h3 class="font-extrabold text-navy-900 mb-2">클린 검수 · 100% A/S 보증</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">수령 직후 정상 환경에서 초기 불량이 확인되면 당일 확인 후 100% 무상 교환 처리합니다.</p>
+                    </div>
+                </div>
+
+                <!-- A/S Guarantee vs Caution Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="p-6 sm:p-8 rounded-3xl bg-emerald-50/60 border border-emerald-200">
+                        <div class="inline-flex items-center gap-2 text-emerald-700 font-extrabold text-sm mb-3">
+                            <i class="fas fa-check-circle text-lg"></i>
+                            <span>100% 무상 교환 A/S 보장 범위</span>
+                        </div>
+                        <ul class="space-y-2.5 text-sm text-slate-700">
+                            <li class="flex items-start gap-2"><span class="text-emerald-600 font-black">•</span><span>수령 직후 최초 로그인 시 비밀번호 불일치 또는 계정 접속 불가</span></li>
+                            <li class="flex items-start gap-2"><span class="text-emerald-600 font-black">•</span><span>사용 전 초기 상태부터 이미 보호조치·이용 제한이 걸려 있는 경우</span></li>
+                            <li class="flex items-start gap-2"><span class="text-emerald-600 font-black">•</span><span>주문한 계정 유형(휴면 실명·1년+ 비실명·일회용)과 스펙이 상이한 경우</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="p-6 sm:p-8 rounded-3xl bg-slate-50 border border-slate-200">
+                        <div class="inline-flex items-center gap-2 text-slate-800 font-extrabold text-sm mb-3">
+                            <i class="fas fa-exclamation-circle text-amber-500 text-lg"></i>
+                            <span>사용자 환경 주의사항 (교환 제외 기준)</span>
+                        </div>
+                        <ul class="space-y-2.5 text-sm text-slate-600">
+                            <li class="flex items-start gap-2"><span class="text-amber-600 font-black">•</span><span>해외 VPN·공용 프록시·동일 IP 대량 중복 접속으로 발생한 사후 보호조치</span></li>
+                            <li class="flex items-start gap-2"><span class="text-amber-600 font-black">•</span><span>정상 로그인 완료 후 스팸 도배·신고 누적으로 발생한 활동 제재</span></li>
+                            <li class="flex items-start gap-2"><span class="text-amber-600 font-black">•</span><span>사전 예방을 위해 <a href="/pages/resources/security-checklist" class="text-tg-700 font-bold underline">보호조치 체크리스트</a> 및 <a href="/pages/resources/multi-account-safevisit" class="text-tg-700 font-bold underline">SafeVisit 다계정 가이드</a>를 꼭 확인하세요.</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Categorized Support FAQ -->
+        <section id="support-faq" class="py-16 md:py-20">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-10">
+                    <span class="text-xs font-mono font-bold text-tg-600 uppercase tracking-wider">HELP CENTER FAQ</span>
+                    <h2 class="text-2xl sm:text-3xl font-black text-navy-900 mt-1">자주 묻는 고객센터 질문</h2>
+                </div>
+
+                <!-- Category Filter Pills -->
+                <div class="flex flex-wrap justify-center gap-2 mb-8">
+                    <button type="button" onclick="filterFaq('all', this)" class="faq-cat-btn faq-cat-active px-4 py-2 rounded-full border border-slate-200 bg-white text-xs font-extrabold transition">전체</button>
+                    <button type="button" onclick="filterFaq('order', this)" class="faq-cat-btn px-4 py-2 rounded-full border border-slate-200 bg-white text-slate-600 text-xs font-extrabold transition">주문 · 단가</button>
+                    <button type="button" onclick="filterFaq('delivery', this)" class="faq-cat-btn px-4 py-2 rounded-full border border-slate-200 bg-white text-slate-600 text-xs font-extrabold transition">발송 · 수령</button>
+                    <button type="button" onclick="filterFaq('as', this)" class="faq-cat-btn px-4 py-2 rounded-full border border-slate-200 bg-white text-slate-600 text-xs font-extrabold transition">A/S · 보안</button>
+                </div>
+
+                <div class="space-y-3" id="faq-list">
+                    <div class="faq-item border border-slate-200 rounded-2xl bg-white overflow-hidden" data-cat="order">
+                        <button type="button" onclick="toggleFaq(this)" class="w-full p-5 text-left font-bold text-navy-900 flex justify-between items-center hover:bg-slate-50 text-sm sm:text-base">
+                            <span>Q. 현재 3종 계정 기준 단가와 최소 구매 수량은 어떻게 되나요?</span>
+                            <i class="fas fa-chevron-down text-slate-400 transition-transform rotate-180"></i>
+                        </button>
+                        <div class="px-5 pb-5 pt-3 text-sm text-slate-600 leading-relaxed border-t border-slate-100 bg-slate-50/40">
+                            일회용 계정은 <strong>₩1,600 (20개부터 ~ · 서비스 3~5개 추가 증정)</strong>, 1년 이상 비실명 계정은 <strong>₩14,000 (5개부터 ~)</strong>, 휴면(실명) 계정은 <strong>₩18,000 (5개부터 ~)</strong> 기준입니다. 단, 가격은 실시간 상황에 따라 변동이 있을 수 있어 상담 시 최종 안내해 드립니다.
+                        </div>
+                    </div>
+
+                    <div class="faq-item border border-slate-200 rounded-2xl bg-white overflow-hidden" data-cat="delivery">
+                        <button type="button" onclick="toggleFaq(this)" class="w-full p-5 text-left font-bold text-navy-900 flex justify-between items-center hover:bg-slate-50 text-sm sm:text-base">
+                            <span>Q. 상담 후 결제가 끝나면 계정은 얼마나 빨리 발송되나요?</span>
+                            <i class="fas fa-chevron-down text-slate-400 transition-transform"></i>
+                        </button>
+                        <div class="hidden px-5 pb-5 pt-3 text-sm text-slate-600 leading-relaxed border-t border-slate-100 bg-slate-50/40">
+                            공식 텔레그램(<code>@gamza79</code>)으로 입금 및 주문이 확인되면 1차 검수를 마친 계정 정보를 평균 5분 이내에 즉시 발송해 드립니다.
+                        </div>
+                    </div>
+
+                    <div class="faq-item border border-slate-200 rounded-2xl bg-white overflow-hidden" data-cat="as">
+                        <button type="button" onclick="toggleFaq(this)" class="w-full p-5 text-left font-bold text-navy-900 flex justify-between items-center hover:bg-slate-50 text-sm sm:text-base">
+                            <span>Q. 초기 불량이 생기면 어떻게 A/S 교환을 받나요?</span>
+                            <i class="fas fa-chevron-down text-slate-400 transition-transform"></i>
+                        </button>
+                        <div class="hidden px-5 pb-5 pt-3 text-sm text-slate-600 leading-relaxed border-t border-slate-100 bg-slate-50/40">
+                            위 양식 생성기의 <strong>[초기 불량 A/S]</strong> 탭에서 증상과 수량을 작성해 <code>@gamza79</code>로 보내주시면 확인 즉시 100% 무상 교환 처리해 드립니다.
+                        </div>
+                    </div>
+
+                    <div class="faq-item border border-slate-200 rounded-2xl bg-white overflow-hidden" data-cat="order">
+                        <button type="button" onclick="toggleFaq(this)" class="w-full p-5 text-left font-bold text-navy-900 flex justify-between items-center hover:bg-slate-50 text-sm sm:text-base">
+                            <span>Q. 소량 테스트 구매 후 정기 대량 발주도 가능한가요?</span>
+                            <i class="fas fa-chevron-down text-slate-400 transition-transform"></i>
+                        </button>
+                        <div class="hidden px-5 pb-5 pt-3 text-sm text-slate-600 leading-relaxed border-t border-slate-100 bg-slate-50/40">
+                            네, 가능합니다. 먼저 최소 수량(휴면·비실명 5개 / 일회용 20개)으로 품질을 확인해 보신 뒤, 대량·정기 공급이 필요하시면 <strong>[대량·정기 제휴]</strong> 탭으로 문의해 주시면 별도 파트너 조건을 안내해 드립니다.
+                        </div>
+                    </div>
+
+                    <div class="faq-item border border-slate-200 rounded-2xl bg-white overflow-hidden" data-cat="as">
+                        <button type="button" onclick="toggleFaq(this)" class="w-full p-5 text-left font-bold text-navy-900 flex justify-between items-center hover:bg-slate-50 text-sm sm:text-base">
+                            <span>Q. 수령 후 보호조치를 막으려면 어떻게 접속해야 하나요?</span>
+                            <i class="fas fa-chevron-down text-slate-400 transition-transform"></i>
+                        </button>
+                        <div class="hidden px-5 pb-5 pt-3 text-sm text-slate-600 leading-relaxed border-t border-slate-100 bg-slate-50/40">
+                            1계정 1국내 통신사 IP(LTE/5G 테더링 또는 전용 고정 IP)와 크롬 프로필 분리가 필수입니다. 자세한 7단계 점검 방법은 <a href="/pages/resources/security-checklist" class="text-tg-700 font-bold underline">보호조치 예방 체크리스트</a>에서 무료로 확인하실 수 있습니다.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bottom Official Telegram CTA Strip -->
+        <section class="py-14 bg-navy-900 text-white">
+            <div class="max-w-4xl mx-auto px-4 text-center">
+                <div class="inline-flex items-center gap-2 text-sky-400 font-mono text-xs font-bold mb-3">
+                    <i class="fab fa-telegram-plane"></i> OFFICIAL SUPPORT · @gamza79
+                </div>
+                <h2 class="text-2xl sm:text-3xl font-black mb-3">궁금한 점이 남으셨나요? 지금 바로 물어보세요</h2>
+                <p class="text-slate-300 text-sm sm:text-base mb-7">
+                    계정 유형 추천부터 실시간 재고 확인, A/S 접수까지 텔레그램에서 가장 빠르게 답변드립니다.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center gap-3">
+                    <a href="https://t.me/gamza79" target="_blank" rel="noopener noreferrer" class="bg-tg-500 hover:bg-tg-600 text-white font-extrabold px-8 py-4 rounded-2xl shadow-lg shadow-sky-500/25 transition flex items-center justify-center gap-2 text-base">
+                        <i class="fab fa-telegram-plane text-xl"></i>
+                        <span>공식 텔레그램 (@gamza79) 1:1 상담 시작</span>
+                    </a>
+                    <a href="/pages/resources" class="bg-white/10 hover:bg-white/20 text-white font-bold px-7 py-4 rounded-2xl border border-white/15 transition text-sm flex items-center justify-center">
+                        마케팅 자료실 가이드 먼저 보기
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white text-slate-600 py-12 border-t border-slate-200 text-xs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-3">
+                <span class="text-2xl">💡</span>
+                <div>
+                    <div class="font-extrabold text-navy-900 text-base">똑똑한아이디</div>
+                    <div class="text-slate-500 mt-0.5">Official Support Center · ddokddokid.com</div>
+                </div>
+            </div>
+            <div class="flex flex-wrap justify-center gap-5 font-semibold text-slate-600">
+                <a href="/" class="hover:text-tg-600">홈</a>
+                <a href="/pages/blog" class="hover:text-tg-600">블로그</a>
+                <a href="/pages/cafe" class="hover:text-tg-600">카페</a>
+                <a href="/pages/kin" class="hover:text-tg-600">지식인</a>
+                <a href="/pages/resources" class="hover:text-tg-600">마케팅 자료실</a>
+                <a href="/pages/support" class="text-tg-600 font-extrabold">고객센터</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Copy Toast -->
+    <div id="copy-toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-navy-900 text-white px-5 py-3 rounded-2xl shadow-2xl border border-sky-400/30 text-xs sm:text-sm font-bold flex items-center gap-2.5">
+        <i class="fas fa-check-circle text-emerald-400"></i>
+        <span id="copy-toast-text">복사되었습니다.</span>
+    </div>
+
+    <script>
+        let currentTab = 'order';
+
+        function toggleMobileMenu() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('copy-toast');
+            document.getElementById('copy-toast-text').innerText = msg;
+            toast.classList.add('show');
+            setTimeout(() => toast.classList.remove('show'), 2600);
+        }
+
+        function copyText(text, successMsg) {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(() => showToast(successMsg));
+            } else {
+                const ta = document.createElement('textarea');
+                ta.value = text;
+                document.body.appendChild(ta);
+                ta.select();
+                document.execCommand('copy');
+                document.body.removeChild(ta);
+                showToast(successMsg);
+            }
+        }
+
+        function switchBuilderTab(tab) {
+            currentTab = tab;
+            ['order', 'as', 'b2b'].forEach(t => {
+                const btn = document.getElementById('tab-' + t);
+                const panel = document.getElementById('panel-' + t);
+                if (t === tab) {
+                    btn.classList.add('tab-active');
+                    btn.classList.remove('text-slate-600');
+                    panel.classList.remove('hidden');
+                } else {
+                    btn.classList.remove('tab-active');
+                    btn.classList.add('text-slate-600');
+                    panel.classList.add('hidden');
+                }
+            });
+
+            const badgeMap = {
+                order: '신규 구매 상담',
+                as: '초기 불량 A/S 접수',
+                b2b: '대량 · 정기 제휴 문의'
+            };
+            document.getElementById('ticket-badge').innerText = badgeMap[tab];
+            updateTicket();
+        }
+
+        function adjustOrder(type, delta) {
+            const input = document.getElementById('qty-' + type);
+            let val = parseInt(input.value) || 0;
+            val = Math.max(0, val + delta);
+            if (type === 'disposable' && val > 0 && val < 20) val = delta > 0 ? 20 : 0;
+            if ((type === 'nonreal' || type === 'dormant') && val > 0 && val < 5) val = delta > 0 ? 5 : 0;
+            input.value = val;
+            updateTicket();
+        }
+
+        function updateTicket() {
+            const preview = document.getElementById('ticket-preview');
+
+            if (currentTab === 'order') {
+                let dQty = Math.max(0, parseInt(document.getElementById('qty-disposable').value) || 0);
+                let nQty = Math.max(0, parseInt(document.getElementById('qty-nonreal').value) || 0);
+                let rQty = Math.max(0, parseInt(document.getElementById('qty-dormant').value) || 0);
+                const channel = document.getElementById('order-channel').value;
+                const memo = document.getElementById('order-memo').value.trim();
+
+                let lines = ['[똑똑한아이디 신규 구매 상담]'];
+                let total = 0;
+
+                if (dQty > 0) {
+                    const sub = dQty * 1600;
+                    total += sub;
+                    lines.push(`• 일회용 계정: ${dQty}개 (₩${sub.toLocaleString()} / 서비스 3~5개 증정)`);
+                }
+                if (nQty > 0) {
+                    const sub = nQty * 14000;
+                    total += sub;
+                    lines.push(`• 비실명(1년 이상): ${nQty}개 (₩${sub.toLocaleString()})`);
+                }
+                if (rQty > 0) {
+                    const sub = rQty * 18000;
+                    total += sub;
+                    lines.push(`• 휴면(실명) 계정: ${rQty}개 (₩${sub.toLocaleString()})`);
+                }
+
+                if (total === 0) {
+                    lines.push('• 희망 계정 유형 및 수량 상담 요청');
+                } else {
+                    lines.push(`• 예상 합계: ₩${total.toLocaleString()} (실시간 변동 가능)`);
+                }
+
+                lines.push(`• 주력 활용 채널: ${channel}`);
+                if (memo) lines.push(`• 추가 요청: ${memo}`);
+                lines.push('\n빠른 재고 확인 및 구매 안내 부탁드립니다.');
+                preview.innerText = lines.join('\n');
+
+            } else if (currentTab === 'as') {
+                const type = document.getElementById('as-type').value;
+                const count = document.getElementById('as-count').value || '1';
+                const reason = document.getElementById('as-reason').value;
+                const ip = document.getElementById('as-ip').value;
+                const detail = document.getElementById('as-detail').value.trim();
+
+                let lines = [
+                    '[똑똑한아이디 초기 불량 A/S 접수]',
+                    `• 구매 계정 유형: ${type}`,
+                    `• 교환 요청 수량: ${count}개`,
+                    `• 발생 증상: ${reason}`,
+                    `• 접속 환경: ${ip}`
+                ];
+                if (detail) lines.push(`• 상세 메모: ${detail}`);
+                lines.push('\n확인 후 100% 무상 교환 처리 부탁드립니다.');
+                preview.innerText = lines.join('\n');
+
+            } else {
+                const vol = document.getElementById('b2b-volume').value;
+                const main = document.getElementById('b2b-main').value;
+                const memo = document.getElementById('b2b-memo').value.trim();
+
+                let lines = [
+                    '[똑똑한아이디 대량·정기 제휴 문의]',
+                    `• 예상 월간 소요량: ${vol}`,
+                    `• 주력 필요 라인업: ${main}`
+                ];
+                if (memo) lines.push(`• 문의 내용: ${memo}`);
+                lines.push('\n대행사/정기 공급 파트너 단가 상담 부탁드립니다.');
+                preview.innerText = lines.join('\n');
+            }
+        }
+
+        function copyTicketOnly() {
+            const text = document.getElementById('ticket-preview').innerText;
+            copyText(text, '상담 양식이 복사되었습니다. 텔레그램에 붙여넣어 전송하세요.');
+        }
+
+        function copyAndOpenTelegram() {
+            const text = document.getElementById('ticket-preview').innerText;
+            copyText(text, '양식이 복사되었습니다! 공식 텔레그램(@gamza79)으로 이동합니다.');
+            setTimeout(() => {
+                window.open('https://t.me/gamza79', '_blank', 'noopener,noreferrer');
+            }, 350);
+        }
+
+        function toggleFaq(btn) {
+            const content = btn.nextElementSibling;
+            const icon = btn.querySelector('.fa-chevron-down');
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                icon.style.transform = 'rotate(180deg)';
+            } else {
+                content.classList.add('hidden');
+                icon.style.transform = 'rotate(0deg)';
+            }
+        }
+
+        function filterFaq(cat, clickedBtn) {
+            document.querySelectorAll('.faq-cat-btn').forEach(b => {
+                b.classList.remove('faq-cat-active');
+                b.classList.add('text-slate-600');
+            });
+            clickedBtn.classList.add('faq-cat-active');
+            clickedBtn.classList.remove('text-slate-600');
+
+            document.querySelectorAll('.faq-item').forEach(item => {
+                if (cat === 'all' || item.dataset.cat === cat) {
+                    item.classList.remove('hidden');
+                } else {
+                    item.classList.add('hidden');
+                }
+            });
+        }
+
+        window.addEventListener('DOMContentLoaded', updateTicket);
+    </script>
+</body>
+</html>
