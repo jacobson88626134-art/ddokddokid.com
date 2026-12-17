@@ -95,7 +95,7 @@
         }
     </style>
 
-    <!-- Schema.org JSON-LD: Organization + WebSite + 3 Products + FAQPage -->
+    <!-- Schema.org JSON-LD: Organization + WebSite + 3 Products (Error-Free) + FAQPage -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -124,40 +124,157 @@
         {
           "@type": "Product",
           "name": "네이버 일회용 계정 (서비스 3~5개 추가 증정)",
+          "image": [
+            "https://ddokddokid.com/img/naver-id-guide-1.webp"
+          ],
           "description": "단기 이벤트 참여, 대량 댓글 침투, 테스트 배포용 일회용 네이버 계정 (최소 20개부터, 서비스 3~5개 증정).",
           "brand": { "@type": "Brand", "name": "똑똑한아이디" },
           "offers": {
             "@type": "Offer",
             "priceCurrency": "KRW",
             "price": "1600",
+            "priceValidUntil": "2027-12-31",
             "availability": "https://schema.org/InStock",
-            "url": "https://ddokddokid.com/#pricing"
+            "url": "https://ddokddokid.com/#pricing",
+            "shippingDetails": {
+              "@type": "OfferShippingDetails",
+              "shippingRate": {
+                "@type": "MonetaryAmount",
+                "value": 0,
+                "currency": "KRW"
+              },
+              "shippingDestination": {
+                "@type": "DefinedRegion",
+                "addressCountry": "KR"
+              },
+              "deliveryTime": {
+                "@type": "ShippingDeliveryTime",
+                "handlingTime": {
+                  "@type": "QuantitativeValue",
+                  "minValue": 0,
+                  "maxValue": 0,
+                  "unitCode": "DAY"
+                },
+                "transitTime": {
+                  "@type": "QuantitativeValue",
+                  "minValue": 0,
+                  "maxValue": 0,
+                  "unitCode": "DAY"
+                }
+              }
+            },
+            "hasMerchantReturnPolicy": {
+              "@type": "MerchantReturnPolicy",
+              "applicableCountry": "KR",
+              "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+              "merchantReturnDays": 1,
+              "returnMethod": "https://schema.org/ReturnByMail",
+              "returnFees": "https://schema.org/FreeReturn"
+            }
           }
         },
         {
           "@type": "Product",
           "name": "네이버 비실명 계정 (1년 이상 숙성)",
+          "image": [
+            "https://ddokddokid.com/img/nonreal-id-guide-1.webp"
+          ],
           "description": "생성 후 1년 이상 경과된 숙성 비실명 네이버 계정. 다계정 보조 및 분산 운영 최적화 (최소 5개부터).",
           "brand": { "@type": "Brand", "name": "똑똑한아이디" },
           "offers": {
             "@type": "Offer",
             "priceCurrency": "KRW",
             "price": "14000",
+            "priceValidUntil": "2027-12-31",
             "availability": "https://schema.org/InStock",
-            "url": "https://ddokddokid.com/#pricing"
+            "url": "https://ddokddokid.com/#pricing",
+            "shippingDetails": {
+              "@type": "OfferShippingDetails",
+              "shippingRate": {
+                "@type": "MonetaryAmount",
+                "value": 0,
+                "currency": "KRW"
+              },
+              "shippingDestination": {
+                "@type": "DefinedRegion",
+                "addressCountry": "KR"
+              },
+              "deliveryTime": {
+                "@type": "ShippingDeliveryTime",
+                "handlingTime": {
+                  "@type": "QuantitativeValue",
+                  "minValue": 0,
+                  "maxValue": 0,
+                  "unitCode": "DAY"
+                },
+                "transitTime": {
+                  "@type": "QuantitativeValue",
+                  "minValue": 0,
+                  "maxValue": 0,
+                  "unitCode": "DAY"
+                }
+              }
+            },
+            "hasMerchantReturnPolicy": {
+              "@type": "MerchantReturnPolicy",
+              "applicableCountry": "KR",
+              "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+              "merchantReturnDays": 1,
+              "returnMethod": "https://schema.org/ReturnByMail",
+              "returnFees": "https://schema.org/FreeReturn"
+            }
           }
         },
         {
           "@type": "Product",
           "name": "네이버 휴면 (실명) 계정",
+          "image": [
+            "https://ddokddokid.com/img/realname-id-guide-1.webp"
+          ],
           "description": "100% 국내 실명 인증이 완료된 고연식 휴면 실명 계정. 블로그 상위노출, 대형 카페, 지식인 채택 최적화 (최소 5개부터).",
           "brand": { "@type": "Brand", "name": "똑똑한아이디" },
           "offers": {
             "@type": "Offer",
             "priceCurrency": "KRW",
             "price": "18000",
+            "priceValidUntil": "2027-12-31",
             "availability": "https://schema.org/InStock",
-            "url": "https://ddokddokid.com/#pricing"
+            "url": "https://ddokddokid.com/#pricing",
+            "shippingDetails": {
+              "@type": "OfferShippingDetails",
+              "shippingRate": {
+                "@type": "MonetaryAmount",
+                "value": 0,
+                "currency": "KRW"
+              },
+              "shippingDestination": {
+                "@type": "DefinedRegion",
+                "addressCountry": "KR"
+              },
+              "deliveryTime": {
+                "@type": "ShippingDeliveryTime",
+                "handlingTime": {
+                  "@type": "QuantitativeValue",
+                  "minValue": 0,
+                  "maxValue": 0,
+                  "unitCode": "DAY"
+                },
+                "transitTime": {
+                  "@type": "QuantitativeValue",
+                  "minValue": 0,
+                  "maxValue": 0,
+                  "unitCode": "DAY"
+                }
+              }
+            },
+            "hasMerchantReturnPolicy": {
+              "@type": "MerchantReturnPolicy",
+              "applicableCountry": "KR",
+              "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+              "merchantReturnDays": 1,
+              "returnMethod": "https://schema.org/ReturnByMail",
+              "returnFees": "https://schema.org/FreeReturn"
+            }
           }
         },
         {
